@@ -1,0 +1,761 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#227949">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:id="@+id/header"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:orientation="horizontal"
+            android:background="#124311"
+            android:paddingHorizontal="8dp"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/schoolLogo"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/logo"
+                android:contentDescription="School Logo"
+                android:adjustViewBounds="true"
+                android:layout_gravity="center_vertical" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Taytay Campus 8286-2928 / 8658-6992"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:gravity="center_vertical"
+                android:layout_gravity="center_vertical" />
+        </LinearLayout>
+
+        <!-- Top Image -->
+        <ImageView
+            android:id="@+id/topImage1"
+            android:layout_width="match_parent"
+            android:layout_height="287dp"
+            android:padding="15dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/congrats" />
+
+        <!-- Accordion section for MBA1 -->
+        <LinearLayout
+            android:id="@+id/accordionMBA1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/headingMBA1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#124311"
+                android:padding="16dp"
+                android:text="BS Accountancy (BSA) and BS Management Accounting (BSMA)"
+                android:fontFamily="@font/regular"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <LinearLayout
+                android:id="@+id/accordionContentMBA1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bone" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/btwo" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bthree" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bfour" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bsmaa" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bsmab" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bsmac" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bsmad" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="13dp"
+                    android:fontFamily="@font/regular"
+                    android:background="#CCE6E4"
+                    android:layout_margin="10dp"
+                    android:text="@string/application_forbsa" />
+
+
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Accordion section for MBA2 -->
+        <LinearLayout
+            android:id="@+id/accordionMBA2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/headingMBA2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#124311"
+                android:padding="16dp"
+                android:text="BS Information System (BSIS) and BS Computer Science (BSCS)"
+                android:fontFamily="@font/regular"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <LinearLayout
+                android:id="@+id/accordionContentMBA2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/c" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/d" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/e" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/f" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/g" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/h" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/i" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/j" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="13dp"
+                    android:fontFamily="@font/regular"
+                    android:background="#CCE6E4"
+                    android:layout_margin="10dp"
+                    android:text="@string/application_forbscs" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Accordion section for MPA1 -->
+        <LinearLayout
+            android:id="@+id/accordionMPA1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/headingMPA1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#124311"
+                android:padding="16dp"
+                android:text="BS Business Administration (BSBA)"
+                android:fontFamily="@font/regular"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <LinearLayout
+                android:id="@+id/accordionContentMPA1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/baone" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/batwo" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bathree" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bafour" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="13dp"
+                    android:fontFamily="@font/regular"
+                    android:background="#CCE6E4"
+                    android:layout_margin="10dp"
+                    android:text="@string/application_forbsba" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Accordion section for MPA2 -->
+        <LinearLayout
+            android:id="@+id/accordionMPA2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/headingMPA2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#124311"
+                android:padding="16dp"
+                android:text="BS in Hospitality Management (BSHM)"
+                android:fontFamily="@font/regular"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <LinearLayout
+                android:id="@+id/accordionContentMPA2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/hmone" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/hmtwo" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/hmthree" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/hmfour" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="13dp"
+                    android:fontFamily="@font/regular"
+                    android:background="#CCE6E4"
+                    android:layout_margin="10dp"
+                    android:text="@string/application_forbshm" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Accordion section for MBA3 -->
+        <LinearLayout
+            android:id="@+id/accordionMBA3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/headingMBA3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#124311"
+                android:padding="16dp"
+                android:text="Bachelor of Elementary Education (BEEd) and Bachelor of Secondary Education (BSEd)"
+                android:fontFamily="@font/regular"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <LinearLayout
+                android:id="@+id/accordionContentMBA3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bsone" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bstwo" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bsthree" />
+                        <ImageView
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:layout_margin="3dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bsfour" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="13dp"
+                    android:fontFamily="@font/regular"
+                    android:background="#CCE6E4"
+                    android:layout_margin="10dp"
+                    android:text="@string/application_forbsed" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Accordion section for MPA3 -->
+        <LinearLayout
+            android:id="@+id/accordionMPA3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/headingMPA3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#124311"
+                android:padding="16dp"
+                android:text="Bachelor of Arts in English Language (AB)"
+                android:fontFamily="@font/regular"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <LinearLayout
+                android:id="@+id/accordionContentMPA3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="13dp"
+                    android:fontFamily="@font/regular"
+                    android:background="#CCE6E4"
+                    android:layout_margin="10dp"
+                    android:text="@string/application_forab" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Footer -->
+        <LinearLayout
+            android:id="@+id/footer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1c5d18">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ABOUT NCBA"
+                        android:textColor="#e6bb5d"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:paddingBottom="8dp" />
+
+                    <TextView
+                        android:id="@+id/inst"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="The Institution"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_brief"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Brief History"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_MVC"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Mission / Vision"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_re"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Recognitions"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_kanta"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="NCBA Hymn"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_car"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Careers"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_con"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Contact us"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/grid_add"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ADMISSION"
+                        android:textColor="#e6bb5d"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:paddingBottom="8dp" />
+
+                    <TextView
+                        android:id="@+id/grid_enrollpro"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Enrollment Procedures"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_gradstu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Graduate Studies"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_coll"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="College"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_basic_ed"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Basic Education"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_sdiscount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Scholarship and \nDiscounts"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_cre"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Credentials"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ACADEMICS"
+                        android:textColor="#e6bb5d"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:paddingBottom="8dp" />
+
+                    <TextView
+                        android:id="@+id/grid_gradprogs"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Graduate Program"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_cp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Collegiate Program"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_shsp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Senior High School \nProgram"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_basicprog"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Basic Education Program"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+
+                    <TextView
+                        android:id="@+id/grid_progofferings"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Program Offerings"
+                        android:textColor="#ffffff"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="4dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Follow our Facebook Page: fb.com/ncba.officialpage\nAll rights reserved © 2017 National College of Business and Arts"
+                android:textColor="#e6bb5d"
+                android:textSize="11sp"
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp"
+                android:lineSpacingExtra="4dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,454 @@
+<resources>
+    <string name="app_name">NCBA--</string>
+
+
+    <string name="application_acadss">
+       ACADEMIC PROGRAMS
+\n\nLiving up to its founder’s vision, NCBA has opted to remain as a specialized school and its growth measured and steady through the years. From that small edifice along R. Papa St. , NCBA gradually expanded its academic programs and facilities with the purpose of producing for the nation the type of educated manpower it needs for its development and well-being.
+
+\n\nAll the policies, programs and activities of the College are in consonance with its school philosophy, which states that “every individual, regardless of race, creed and age, has the inalienable right to quality education, which is in keeping with his dignity as a human being and which he needs in the attainment of a happy and useful life and in working for unity and peace in the society of man.”
+
+\n\nIn addition, the National College of Business and Arts offers a rich academic program that includes extensive internship opportunities for students interested in pursuing a career in public or private service.
+
+\n\nFinally, preparing for a career is a vital part of NCBA’s education program. The College’s commitment to quality education was likewise manifested in its training of would-be teachers as evidenced in the yearly high percentage of board exam passers. Graduates of other college courses intending to pursue a career in grade school or high school teaching are also accommodated in NCBA’s education program via the Certificate of Professional Education.
+   \n </string>
+
+
+    <string name="application_offer">
+       • Bachelor of Science in Accountancy (BSA)
+                  \n \n• Bachelor of Science in Management Accounting (BSMA)
+                   \n\n• Bachelor of Science in Hospitality Management (BSHM)
+                   \n\n• Bachelor of Science in Business Administration (BSBA) major in:
+                 \n                    • Human Resource Management
+                   \n                    • Financial Management
+                   \n                    • Marketing Management
+                   \n                    • Operations Management
+                   \n\n• Bachelor of Science in Information System (BSIS) – Cubao and Fairview campus only
+                   \n \n• Bachelor of Science in Computer Science (BSCS) – Taytay campus only
+                  \n \n• Bachelor of Arts (AB) in English Language – Fairview and Taytay campus only
+                  \n \n• Bachelor of Elementary Education (BEEd)
+                 \n   \n• Bachelor of Secondary Education (BSEd) with specialization in:
+                   \n                    • English
+                 \n  \n• Certificate in Professional Education (CPE)"
+ </string>
+
+
+    <string name="application_taytayonly">
+       • Associate in Computer Science (ACS)
+                  \n \n• Associate in Hospitality Management (AHM)
+
+ </string>
+
+    <string name="application_basiced">
+       • Kinder
+                  \n \n• Elementary (Grade 1-6)
+
+        \n \n• Junior High School (Grade 7-10)
+       \n \n• Senior High School (Grade 11-12) – ABM, HUMSS and GA strands
+
+ </string>
+    <string name="application_eh">
+       • Master in Business Administration (MBA)
+                  \n \n• Master in Public Administration (MPA)
+
+ </string>
+
+
+    <string name="application_oo">
+       GRADUATE PROGRAMS
+        \n\nCenter for Graduate Studies in Business and Management
+\n\nPROGRAM OBJECTIVES
+\n\nIn the business world, there are increasing opportunities and competitiveness. At stake are key managerial positions and entrepreneurial possibilities. To those who are competent and qualified there are unlimited potentials. The National College of Business and Arts, aware of these opportunities offers an MBA Program with the following underlying objectives for students:
+
+\n\n• To develop (whether they are already gainfully employed in business establishments or engaged in their own private business) the entrepreneurial and managerial ability to successfully confront the complex problems of the business world.
+\n• To develop critical thinking directed towards action, reduce margin or error in the formulation and implementation of decisions.
+\n• To develop a real sense of relationship between the economic, spiritual, political, social and technological environment vis a vis the dynamic life of the business firm.
+\n• To afford professionals an opportunity to pursue a comprehensive program in business management which includes not only theories, concepts, and techniques in business, as well as its application based on Philippine conditions.
+
+ </string>
+
+    <string name="application_formpa">
+    Center for Graduate Studies in Business and Management
+    \n\nThe Program offers Plan A (Thesis Program):
+
+   \n • Basic course (9 units)
+   \n • Major course (15 units)
+   \n • Cognate course (12 units)
+   \n • Thesis (6 units)
+   \n\n Plan B (Non-Thesis Program)
+   \n • Basic course (9 units)
+    \n • Major course (15 units)
+    \n • Cognate course (12 units) </string>
+    <string name="application_forbsa">
+    Our curriculum is designed to provide students with the technical accounting knowledge and skills, and with the integration of professional values and work ethics that are essential to meet the rapidly changing demands and challenges of the accounting profession.
+
+   \n\n Accounting continues to be a field with one of the highest demands for graduates. To meet this demand, the program has the following objectives:
+
+    \n\n • Provide students with the knowledge and tools needed to obtain meaningful employment and have successful career in the accounting field.
+    \n • Employ critical-thinking, analytical, and problem-solving skills to resolve complex business and accounting issues.
+    \n • Provide students the educational requirements of various professional accounting certification examinations.
+    \n • Identify the appropriate managerial and business issues critical in analyzing accounting data and other information used for identifying and assessing opportunities and risks, developing organizational plans, allocating resources, and accomplishing objectives.
+    \n • Apply relevant accounting principles and standards to specific business activities and workplace situations.
+    \n • Employ national, international, and historical perspectives to analyze accounting and business issues.
+    \n • Identify ethical issues associated with accounting and business situations and apply appropriate principles of ethics and civic responsibility.
+    \n • Use analytical and research tools to monitor evolving accounting standards and practices and to maintain professional skills in a changing business environment.
+    \n • Apply the interpersonal and leadership skills expected of today’s accounting professional. </string>
+
+
+    <string name="application_forbsba">
+       PACUCOA Level II Reaccredited (NCBA-Cubao)
+
+\n\nThrust : Business Development with Global Perspective
+
+\n\nThis program of study is an integration of the basic business, core business and professional courses that are geared towards developing our students to become effective business leaders in the future. The program’s thrust is to focus their study in one of the four areas, namely: Human Resource Development Management, Financial Management, Marketing Management and Operations Management.
+
+\n\nUpon completion of the program, our students can successfully pursue careers in the public and private sectors. This degree program is also designed to complement the graduate business programs such as, Masters in Business Administration (M.B.A.)
+
+ </string>
+    <string name="application_forbscs">
+       Thrust: Expertise in Information Network
+
+\n\nThe BSIS/BSCS degree programs aim to produce Information Technology (IT) professionals with specialized skills catering to the needs of the I.T. industry. These programs primarily cover a wide range of learning that includes Computer Programming using different kinds of computer programming languages from 2nd Generation to 3rd Generation’s Object Oriented Programming; Systems Analysis and Design, Object Oriented Analysis tool for the improvement of business Information System; Sofware Engineering and systems integration into a multi-platform environment.
+
+\n\nThe program aims to develop its students with the appropriate industry standards closed and open source systems and enough skills in application-oriented environment, Integrated Development Environment Web Application programming with integration of Content Management Systems(CMS) via open source implementation, large scale database development, networking application and administration in a multi and crossed platform environment, and network planning and managements.
+
+\n\nWhile the course of practice is done independently, there are numerous opportunities to develop teamwork skills with group based projects throughtout the course. The students will apply their knowledge in academic theory and system development by completing an industry-based project in order to expose and train them to work in a professional environment.
+
+ </string>
+    <string name="application_forbshm">
+     Thrust : Catering to Global Demands and Standards
+
+\n\nThe BSHM program offers competitive and industry-based curriculum that provides the students with the required competencies and positive work values needed to meet the demands of the changing industry and global environment. The program also provides the students with practical alternative learning through various skills development activities, seminars and educational tours. Likewise, the program aims to provide the Hotel and Restaurant industry with graduates who possess the requisite knowledge, skills and values to become successful entrepreneurs.
+
+\n\nObjectives
+• To provide students with a strong management and service orientation, as well as global perspective of the hotel and restaurant operations.
+• Provide students the necessary knowledge and skills needed to develop the competencies required in order to prepare them for gainful employment within the service industry both locally and abroad.
+
+ </string>
+    <string name="application_forbsed">
+     Thrust : Teachers as Models of Social Responsiveness
+\n\n
+The Education curriculum aims to equip future teachers with a wide range of theoretical and methodological skills that are important for a more innovative approach to teaching in order to maximize student learning.
+
+ </string>
+    <string name="application_forab">
+      Our program focuses on basic skills development for effective communication as well as developing a deeper appreciation for various literary works.
+
+ </string>
+    <string name="application_forabm">
+    This strand focuses on the basic concepts of financial management, business management as well as corporate operations.  ABM will be able to lead you into management and accounting careers.
+</string>
+
+    <string name="application_forgas">
+    This strand offers a general curriculum for students who are more flexible to pursue a career path they have yet to decide on. It includes courses in Humanities, Social Science, Economics Organization and Management, as well as Electives that will allow students the flexibility to take courses that are aligned with their own interest.
+
+</string>
+
+    <string name="application_forhums">
+    This strand focuses on the study of human behavior and societal changes, and analysis of arts, culture, literature and politics. It also involves political science, anthropology, linguistics, psychology and communication.
+</string>
+
+    <string name="application_forer">
+    SENIOR HIGH SCHOOL PROGRAMS
+   \n\n Senior High School is two years of specialized upper secondary education where students may choose a specialization based on aptitude and interests. The choice of career track defines the content of the subjects student will take in Grades 11 and 12.
+</string>
+    <string name="application_forerr">
+    NCBA offers the following Academic strands:</string>
+    <string name="application_forelem">
+    Objectives
+
+    \n\nThe College aims to develop its students to become well-rounded individuals and to train them to be productive and responsible citizens by :
+
+   \n\n1. Providing a good general education foundation enriched with practical exercises and theoretical knowledge;
+   \n\n2. Promoting intellectual and cultural values within the school environment;
+   \n\n3. Developing student occupational proficiency in order to keep them abreast with the current global standards in various industries;
+   \n\n4. Encouraging active involvement in the socio-economic and political processes in nation building.
+    \n\nACADEMIC PROGRAMS
+
+    \n • Kinder
+    \n • Elementary
+    \n • Junior High School
+    \n • Senior High School (ABM, HUMSS and GAS)</string>
+
+
+    <string name="application_entrance">Entrance scholarship is given to elementary and senior high school (SHS) graduates who obtained an academic excellence award of With Highest Honor (98-100%) and graduated from a class of not less than fifty (50) students.
+\n\n───────────────────────────────────
+
+   \n\n To apply for a scholarship, pls go to the Registrar’s Office for processing of your application.  Deadline for submission is on the last day of enrollment.
+</string>
+    <string name="application_academic">
+        COLLEGE
+
+\n\nFor bonafide students with a General Weighted Average (GWA) of not lower than 1.20 and 1.30 and must:
+
+\n\n1. be enrolled in full load of academic units as prescribed in the curriculum;
+\n2. have no grade lower than 2.0 for full scholar and 2.5 for partial scholar in any academic and/or non-academic courses;
+\n3. have no “dropped” remark in any course previously enrolled
+\n\nHIGH SCHOOL
+
+\nFor entrance scholars who maintain a rank of With Highest Honor (98-100%) standing or those non-entrance scholars who consistently place With Highest Honor standing all throughout High School (Grade 7-12).
+\n\n───────────────────────────────────
+\n\nTo apply for a scholarship, pls go to the Registrar’s Office for processing of your application. Deadline for submission is on the last day of enrollment.
+        </string>
+    <string name="application_others">
+        PD #577 – AFP EDUCATIONAL BENEFIT
+
+\n\nIn accordance with the existing guidelines as provided for under PD #577, scholarship is granted to the dependants of military personnel.
+
+\n\nPVAO, CHED, DEPED and LGUs FUNDED SCHOLARSHIPS
+\n\nOther government funded scholarships provided by the PVAO, CHED, DEPED and LGUs are also available for eligible applicants.
+\n\n───────────────────────────────────
+\n\nTo apply for a scholarship, pls go to the Registrar’s Office for processing of your application. Deadline for submission is on the last day of enrollment.
+
+
+         </string>
+    <string name="application_discount">
+        Incentives are given to families with at least three siblings simultaneously enrolled at NCBA. Incentives are in the form of credit adjustments applied on the student accounts.
+
+\n\n(For more information, pls. inquire at the Finance Office)
+
+         </string>
+    <string name="application_walkin">
+    (New Students)
+
+\n1. Report Card (Form 138 / SF 10)
+\n2. Certificate of Good Moral Character
+\n3. Birth Certificate – original and photocopy
+\n4. 2 pcs 2×2 ID picture
+\n5. 2 pcs letter envelope (long) with stamps
+
+\n\n(Transferees)
+
+\n1. Certificate of Transfer Credential
+\n2. Scholastic Record / Certificate of Grades
+\n3. Certificate of Good Moral Character
+\n4. Birth Certificate – original and photocopy
+\n5. 2 pcs 2×2 ID picture
+\n6. 2 pcs letter envelope (long) with stamps
+
+\n\n(Cross-Enrollee)
+
+\n1. Permit to Cross-enroll
+\n2. Certificate of Good Moral Character (if cross-enrollee from another school)
+\n3. 2 pcs 2×2 ID picture
+\n4. 2 pcs letter envelope (long) with stamps
+     </string>
+    <string name="application_dainstitutionlaman">
+As an institution of higher education, we are a teaching and learning community dedicated to the search for truth, the transmission of knowledge, and the appreciation of beauty.
+
+\n\nNational College of Business and Arts is committed to the education of the whole person – mind and heart, body and spirit. Our undergraduate programs are built on a core curriculum rooted in the liberal arts and business administration. Our curricula are balanced with career preparation and stress the importance of integrating knowledge, critical thinking, problem solving, communication, and aesthetic appreciation. Our graduate programs concentrate in the areas of professional studies which combine theory and practice. In addition to our academic programs, we are actively engaged with the local community in providing cultural, educational, and professional events.
+
+\n\nNational College of Business and Arts attracts a student population with a broad range of backgrounds, abilities, and needs. We admit freshman, transferees, and graduate students. Some of our students are working fulltime who choose to study part-time by attending our night classes .
+
+\n\nFor 50 years, NCBA has demonstrated an ability to adapt to changes in society. We remain flexible and innovative within the context of our mission/vision. Our future actions will remain focused on our commitment to the total development of our students as a whole person and become more involved with the local community. We will continue to renew and improve our programs and services so that our graduates will be well prepared to work in the twenty-first century.
+</string>
+
+    <string name="application_da"> Admission is open to all Senior High School graduates who meet all the requirements necessary for registration.</string>
+    <string name="application_de">Admission Requirements</string>
+    <string name="application_cubao"> Choose Department:
+
+    \n\n1. Basic Education
+    \n2. College
+   \n3.  Graduate Studies</string>
+    <string name="application_tay">
+        BASIC EDUCATION DEPARTMENT
+   \n\n New and Transferees
+    \n\n1. Registrar’s Office (Main Bldg. – Ground Flr. )\n
+        \n• Submit credentials for evaluation
+   \n • Fill out an application form
+   \n • Process registration
+   \n • Secure an assessment form
+  \n\n2. Finance Office (Main Bldg – Ground Flr.)
+   \n• Present approved assessment form
+   \n • Pay the tuition and other school fees
+   \n • Secure an official receipt
+   \n\n3. • COM Section (Main Bldg – Ground Flr. – ENCODING)
+   \n• Present official receipt of tuition fee
+   \n • Secure a Certificate of Matriculation (COM)
+   \n\n4. Gmail Section (Main Bldg – Ground Flr. – MIS)
+    \n• Present the COM
+    \n• Sign up for NCBA Gmail account</string>
+
+
+    <string name="application_tayy">
+    Enrollment Procedure for Walk-in Applicants
+    \n\nCOLLEGE DEPARTMENT
+    \n\nNew Student and Transferees
+    \n\n1. Admission Office (Main Bldg. – Ground Flr.)
+   \n• Present credentials for evaluation
+    \n• Fill out an application form
+   \n• Secure permit for the entrance examination
+   \n\n2.  Finance Office (Main Bldg. – Ground Flr.)
+   \n• Present permit to the cashier
+    \n• Pay the entrance exam fee
+    \n• Secure an official receipt for the exam
+   \n\n3.  Guidance Office (Elementary Bldg. Ground Flr.)
+   \n• Present official receipt of entrance exam
+   \n• Take the entrance examination
+    \n•Secure results of the exam and endorsement for interview
+   \n\n4 Office of the Student Affairs (Main Bldg. – Ground Flr.)
+   \n• Report for interview
+    \n• Secure permit to enroll
+   \n\n5. Admission Office (Main Bldg. – Ground Flr.)
+    \n• Submit Enrollment Permit
+   \n• Process registration
+   \n• Secure an assessment form
+   \n\n6.  Finance Office (Main Bldg. – Ground Flr.)
+    \n• Present approved assessment form
+   \n• Pay the tuition and other school fees
+   \n• Secure an official receipt
+   \n\n7. COM Section (Main Bldg. – Ground Flr. – ENCODING)
+   \n• Present official receipt of tuition fee
+    \n•Secure a Certificate of Matriculation (COM)
+   \n\n8. Gmail Section (Main Bldg. – Ground Flr. MIS)
+    \n• Present the COM
+    \n• Sign up for NCBA Gmail account
+   \n\n9. ID Section (Annex Bldg.)
+    \n• Present the COM
+    \n• Secure school ID
+    \n\n10. Clinic (Annex Bldg.)
+    \n• Present the COM
+    \n• Fill out the medical information sheet
+  \n\n11. Uniform Section (Annex Bldg. Rm. 105)
+   \n• Present the COM
+   \n• Order uniform and pay at the Cashier
+   \n• Present official receipt of uniform and claim the uniform
+    \n\n12. PE and NSTP Uniform ((Main Bldg. – Ground Flr. Executive Office/Bookstore)
+   \n• Present the COM
+   \n• Order uniform</string>
+
+    <string name="application_cross">
+For Cross-Enrollees
+\n\n1. Registrar’s Office (Main Bldg. – Ground Flr. )
+\n• Present cross-enrollment permit and requirements
+\n• Secure an endorsement for interview
+\n\n2. Office of the Student Affairs (Main Bldg. – Ground Flr.)
+\n• Report for interview
+\n• Secure approval to enroll
+\n\n3. Registrar’s Office (Main Bldg. – Ground Flr.)
+\n• Process registration
+\n• Secure an assessment form
+\n\n4. Finance Office (Main Bldg. – Ground Flr.)
+\n• Present the approved assessment form
+\n• Pay the tuition and other school fees
+\n• Secure an official receipt
+\n\n5. COM Section (Main Bldg. – Ground Flr. – ENCODING)
+\n• Present the official receipt
+\n• Secure a Certificate of Matriculation (COM)
+\n\n6. Gmail Section (Main Bldg. – Ground Flr. – MIS)
+\n• Present the COM
+\n• Sign up for NCBA Gmail account
+\n\n7. ID Section (ANNEX Bldg.)
+\n• Present the COM
+\n• Secure the school ID
+\n\n8. Clinic (ANNEX Bldg. – Ground Flr.)
+\n• Present the COM
+\n• Fill out the medical information sheet
+        </string>
+    <string name="application_old"> For Old Students and Returnees
+       \n\n1. Computer Lab (Main Bldg. Third Flr. – Rm 30)
+\n• Register your classes
+\n• Print the assessment form
+\n\n2.Registrar’s Office (Main Bldg.)
+\n• Secure approval of the assessment form
+\n\n3. Finance Office (Main Bldg.)
+\n• Present the approved assessment form
+\n• Pay the tuition and other school fees
+\n• Secure an official receipt
+\n\n4. COM Section (Main Bldg. – Ground Flr. – ENCODING)
+\n• Present the official receipt
+\n• Secure a Certificate of Matriculation (COM)
+\n\n5. Gmail Section (for returnees only) (Main Bldg. – Ground Flr. MIS)
+\n• Present the COM and Official Receipt
+\n• Sign up for NCBA Gmail account
+\n\n6. ID Section (ANNEX Bldg.)
+\n• Present the COM
+\n• Secure the school ID
+\n\n7. Clinic (ANNEX Bldg. Ground Flr.)
+\n• Present the COM
+\n• Fill out the medical information sheet
+\n\n8. Uniform Section (Annex Bldg. Rm. 105 )
+\n• Present the COM
+\n• Order uniform and pay at the Cashier
+\n• Present official receipt of uniform and claim the uniform
+\n\n9. PE and NSTP Uniform (Main Bldg. – Ground Flr. Executive Office/Bookstore)
+\n• Present the COM
+\n• Order uniform
+
+</string>
+    <string name="application_dabasic">
+   Admission Policies
+\n\nApplicants are required to submit all the necessary documents enumerated below and to pass the screening process.</string>
+
+    <string name="application_dabasicc">
+   Admission Requirements</string>
+
+    <string name="application_dabasiccc">
+   Walk-in Applicant
+\n\n1. Report Card (Form 138 / SF 10)
+\n2. Certificate of Good Moral Character
+\n3. Birth Certificate – original and photocopy
+\n4. 2pcs 2×2 ID picture
+\n5. 2 pcs letter envelope (long) with stamps
+\n\nNote: For Kinder, only items #3-5 listed above are required</string>
+
+
+    <string name="application_dahistory">
+
+Humble Beginnings
+\n\nIn 1968, at the corner of R. Papa and Lepanto streets, between the two giants in Philippine private education (University of the East with its mammoth population of 65,000 and Far Eastern University with 47,000 enrollees), a small building was erected to house a small school – National College of Business and Arts (N.C.B.A).
+\n\nNCBA’s founder was the late Dr. Doroteo S. Pasion, a well-known educator (former Dean of Commerce of San Beda College, former CPA Review Director of the University of the East, and former President of PSBA), lawyer, accountant, author and civic leader. Dr. Pasion launched NCBA as a public service together with four others who believed in the NCBA concept: Col. Rafael Q. Yap-Diangco, Atty. Jose R. Torres, Mrs. Gloria C. Meñez and Mrs. Lourdes L. Sarabia.
+
+\n\nKeeping to its founder’s vision, NCBA opted to remain as a specialized school and its growth sustained and steady through the years. From a small edifice along R. Papa Street, NCBA slowly expanded its academic programs and facilities with the single purpose of producing for the Nation the type of educated manpower it needs for national development.
+
+\n\nWhen NCBA opened in 1968, its initial offerings were limited to the following courses: Bachelor of Science in Business Administration; Bachelor of Arts; a two-year course in Secretarial Administration; and its own CPA Review. The High School department was opened in School Year 1973-1974, followed by its additional offerings of short terminal courses in Cooperative; Salesmanship; Bookkeeping and Accounting; and Small Business Management in School Year 1974-1975.
+
+\n\nToday, NCBA has a total of three campuses (Cubao, Taytay and Fairview) and boasts of a complete package of academic offerings from K-12 school to an expanded tertiary education program and graduate courses.
+
+\n\nThe three campuses of NCBA are PACUCOA accredited for its BSBA program to attest that the College has formal recognition of an educational program possessing high level of quality based on the analysis of the merits of its educational operations in attaining its objectives and its role in the community that it serves.
+
+\n\nSince its founding, NCBA has endeavored continually to perpetuate its educational policy to offer and provide both facilities and teaching force, a complete education for young men and women and equip them with the skills and training to become responsible citizens and future leaders of the country.</string>
+
+
+    <string name="application_davision">
+  To be recognized as an academic institution for its responsive and innovative educational programs.</string>
+
+
+    <string name="application_damission">
+   The National College of Business and Arts through its educational programs and institutional activities shall produce God-loving, competent and globally competitive professionals to contribute to the progress and development of the nation.</string>
+
+
+    <string name="application_dacore">
+        Commitment
+\nIntegrity
+\nService to all
+\nAccountability\n\n\n\n\n\n\n\n\n</string>
+
+
+    <string name="application_dasched">
+        TO BE ANNOUNCED.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n</string>
+
+    <string name="application_shsh">Admission is open to holders of a bachelor’s degree in any field of discipline from a college/university.  Applicants must satisfactorily complete the admission requirements for graduate study as shown below:</string>
+
+    <string name="application_dash">
+Admission Requirements</string>
+
+    <string name="application_dashh">
+    A graduate student will be eligible for the awarding of an MBA/MPA degree upon satisfactory completion of the following:
+   \n\n1.  Completion of the basic, major and cognate courses as prescribed in the curriculum
+   \n2.  A final grade of at least 2.0 in all courses taken
+   \n3. Passing of the comprehensive exam
+   \n4. Passing of the panel oral defense (for Thesis program)
+   \n5. Minimum residency of two (2) trimesters or must have earned at least twenty four (24) units of credit from NCBA </string>
+
+
+
+
+
+
+
+
+
+
+
+</resources>

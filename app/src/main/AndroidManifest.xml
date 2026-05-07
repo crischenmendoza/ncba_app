@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NCBA"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".aboutUsActivity" />
+        <activity android:name=".institutionActivity" />
+        <activity android:name=".historyActivity" />
+        <activity android:name=".missionActivity" />
+        <activity android:name=".hymnActivity" />
+        <activity android:name=".recognitionActivity" />
+        <activity android:name=".facilitiesActivity" />
+        <activity android:name=".careerActivity" />
+        <activity android:name=".admissionActivity" />
+        <activity android:name=".paymentoptionsActivity" />
+        <activity android:name=".credentialActivity" />
+        <activity android:name=".s_and_discountsActivity" />
+        <activity android:name=".enrollmentprocedureActivity" />
+        <activity android:name=".collegeadmissionActivity" />
+        <activity android:name=".contactusActivity" />
+        <activity android:name=".webmasterActivity" />
+        <activity android:name=".academicsActivity" />
+        <activity android:name=".graduate_programsActivity" />
+        <activity android:name=".collegiate_programsActivity" />
+        <activity android:name=".program_offeringsActivity" />
+        <activity android:name=".seniorActivity" />
+        <activity android:name=".elemActivity" />
+        <activity android:name=".basicedActivity" />
+        <activity android:name=".enrollschedActivity" />
+        <activity android:name=".gradActivity" />
+
+
+
+
+
+
+
+        <activity android:name=".gameView"/>
+
+    </application>
+
+
+
+
+</manifest>
